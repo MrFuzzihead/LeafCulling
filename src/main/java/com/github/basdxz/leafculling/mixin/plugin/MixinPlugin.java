@@ -1,23 +1,25 @@
 package com.github.basdxz.leafculling.mixin.plugin;
 
-import com.falsepattern.lib.mixin.IMixin;
-import com.falsepattern.lib.mixin.IMixinPlugin;
-import com.falsepattern.lib.mixin.ITargetedMod;
-import lombok.*;
 import org.apache.logging.log4j.Logger;
 import org.spongepowered.asm.mixin.extensibility.*;
 
-import static com.github.basdxz.leafculling.Tags.MODNAME;
+import com.falsepattern.lib.mixin.IMixin;
+import com.falsepattern.lib.mixin.IMixinPlugin;
+import com.falsepattern.lib.mixin.ITargetedMod;
+import com.github.basdxz.leafculling.LeafCulling;
+
+import lombok.*;
 
 /**
  * The {@link IMixinConfigPlugin} implementation, delegating most of the logic to FalsePatternLib.
  */
 public final class MixinPlugin implements IMixinPlugin {
+
     /**
      * Logger provided by FalsePatternLib.
      */
     @Getter
-    private final Logger logger = IMixinPlugin.createLogger(MODNAME);
+    private final Logger logger = IMixinPlugin.createLogger(LeafCulling.MODNAME);
 
     /**
      * Invoked by FalsePattern Lib to decide what targeted mods to check for.

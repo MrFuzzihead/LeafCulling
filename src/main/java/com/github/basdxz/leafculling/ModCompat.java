@@ -1,14 +1,16 @@
 package com.github.basdxz.leafculling;
 
+import net.minecraft.block.Block;
+
 import cpw.mods.fml.common.Loader;
 import lombok.*;
 import lombok.experimental.*;
-import net.minecraft.block.Block;
 import tconstruct.TConstruct;
 import tconstruct.world.blocks.OreberryBush;
 
 @UtilityClass
 public final class ModCompat {
+
     private static final int MAX_SIZE_META = 8;
     private static final int MAX_BUSH_TYPE_META = 4;
 
@@ -23,8 +25,7 @@ public final class ModCompat {
     }
 
     public static boolean isBlockTConstructOreberryBushSameMeta(int thisBlockMetadata, int otherBlockMetadata) {
-        if (otherBlockMetadata < MAX_SIZE_META || thisBlockMetadata < MAX_SIZE_META)
-            return false;
+        if (otherBlockMetadata < MAX_SIZE_META || thisBlockMetadata < MAX_SIZE_META) return false;
         return thisBlockMetadata % MAX_BUSH_TYPE_META == otherBlockMetadata % MAX_BUSH_TYPE_META;
     }
 }
