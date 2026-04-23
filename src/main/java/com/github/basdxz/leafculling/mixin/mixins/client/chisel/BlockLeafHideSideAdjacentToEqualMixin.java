@@ -4,7 +4,7 @@ import static com.github.basdxz.leafculling.LeafCulling.isBlockAtSideSameLeaf;
 
 import net.minecraft.world.IBlockAccess;
 
-import org.spongepowered.asm.mixin.*;
+import org.spongepowered.asm.mixin.Mixin;
 
 import team.chisel.block.BlockCarvable;
 import team.chisel.block.BlockLeaf;

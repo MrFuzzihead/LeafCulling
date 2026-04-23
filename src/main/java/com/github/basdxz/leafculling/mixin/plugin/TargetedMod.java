@@ -6,7 +6,8 @@ import java.util.function.Predicate;
 
 import com.falsepattern.lib.mixin.ITargetedMod;
 
-import lombok.*;
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
 
 /**
  * List of targeted mods used for mixing loading logic.

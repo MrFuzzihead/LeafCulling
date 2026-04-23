@@ -2,7 +2,6 @@ package com.github.basdxz.leafculling;
 
 import static com.github.basdxz.leafculling.ModCompat.isBlockTConstructOreberryBush;
 import static com.github.basdxz.leafculling.ModCompat.isBlockTConstructOreberryBushSameMeta;
-import static com.github.basdxz.leafculling.Tags.*;
 import static net.minecraftforge.common.util.ForgeDirection.getOrientation;
 
 import net.minecraft.block.Block;
@@ -10,11 +9,12 @@ import net.minecraft.block.BlockLeavesBase;
 import net.minecraft.world.IBlockAccess;
 import net.minecraftforge.common.util.ForgeDirection;
 
-import org.spongepowered.asm.mixin.injection.callback.*;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import cpw.mods.fml.common.Mod;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
-import lombok.*;
+import lombok.NonNull;
+import lombok.val;
 
 @Mod(
     modid = LeafCulling.MODID,

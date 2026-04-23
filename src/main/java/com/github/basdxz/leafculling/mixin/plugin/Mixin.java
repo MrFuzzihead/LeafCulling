@@ -3,7 +3,13 @@ package com.github.basdxz.leafculling.mixin.plugin;
 import static com.falsepattern.lib.mixin.IMixin.PredicateHelpers.always;
 import static com.falsepattern.lib.mixin.IMixin.PredicateHelpers.require;
 import static com.falsepattern.lib.mixin.IMixin.Side.CLIENT;
-import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.*;
+import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.AETHER;
+import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.BIOMES_O_PLENTY;
+import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.CHISEL;
+import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.FORESTRY;
+import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.KORE_SAMPLE;
+import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.MINEFACTORY_RELOADED;
+import static com.github.basdxz.leafculling.mixin.plugin.TargetedMod.THAUMCRAFT;
 
 import java.util.List;
 import java.util.function.Predicate;
@@ -11,7 +17,8 @@ import java.util.function.Predicate;
 import com.falsepattern.lib.mixin.IMixin;
 import com.falsepattern.lib.mixin.ITargetedMod;
 
-import lombok.*;
+import lombok.Getter;
+import lombok.RequiredArgsConstructor;
 
 @Getter
 @RequiredArgsConstructor

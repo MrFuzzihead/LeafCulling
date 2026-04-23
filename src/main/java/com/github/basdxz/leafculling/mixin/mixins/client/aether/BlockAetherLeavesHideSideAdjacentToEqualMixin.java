@@ -5,9 +5,10 @@ import static com.github.basdxz.leafculling.LeafCulling.handleHidingSidesAdjacen
 import net.minecraft.block.BlockLeaves;
 import net.minecraft.world.IBlockAccess;
 
-import org.spongepowered.asm.mixin.*;
-import org.spongepowered.asm.mixin.injection.*;
-import org.spongepowered.asm.mixin.injection.callback.*;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin({ com.gildedgames.the_aether.blocks.natural.BlockAetherLeaves.class,
     net.aetherteam.aether.blocks.natural.BlockAetherLeaves.class })

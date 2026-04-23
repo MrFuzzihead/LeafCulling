@@ -1,14 +1,14 @@
 package com.github.basdxz.leafculling.mixin.plugin;
 
 import org.apache.logging.log4j.Logger;
-import org.spongepowered.asm.mixin.extensibility.*;
+import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 
 import com.falsepattern.lib.mixin.IMixin;
 import com.falsepattern.lib.mixin.IMixinPlugin;
 import com.falsepattern.lib.mixin.ITargetedMod;
 import com.github.basdxz.leafculling.LeafCulling;
 
-import lombok.*;
+import lombok.Getter;
 
 /**
  * The {@link IMixinConfigPlugin} implementation, delegating most of the logic to FalsePatternLib.
